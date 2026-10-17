@@ -1,9 +1,8 @@
 ---
 source-git-commit: 63d4aea1c818d35724c0cdc14e69ea00eb06b4a0
 workflow-type: tm+mt
-source-wordcount: '74'
-ht-degree: 10%
-
+source-wordcount: '126'
+ht-degree: 36%
 ---
 # Programme und Kampagnen
 
@@ -16,8 +15,8 @@ Programme stellen eine einzelne Marketing-Initiative dar. Erfahren Sie, wie Sie 
 Weitere Informationen finden Sie in den entsprechenden Produkthandbüchern:
 
 * [Grundlegendes zur Dokumentation zu Programmen](https://experienceleague.adobe.com/docs/marketo/using/product-docs/core-marketo-concepts/programs/creating-programs/understanding-programs.html?lang=de)
-* [Grundlegendes zur Dokumentation zu Smart Campaign](https://experienceleague.adobe.com/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/understanding-smart-campaigns.html?lang=de)
+* [Grundlegendes zur Dokumentation zu Smart Campaign](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/understanding-smart-campaigns)
 
 Erfahren Sie von Ihren Kollegen, wie Sie intelligente Kampagnen verwenden:
 
-* [Expert Customer Blog-Beitrag: Smart Campaign 101: Ein tiefer Einblick in die leistungsfähigste Funktion von Adobe Marketo Engage](https://nation.marketo.com/t5/product-blogs/smart-campaigns-101-a-deep-dive-into-adobe-marketo-engage-s-most/ba-p/313385#M1838)
+* [Expert Customer Blog-Beitrag: Smart Campaign 101: Ein tiefer Einblick in die leistungsfähigste Funktion von Adobe Marketo Engage](https://nation.marketo.com/t5/product-blogs/smart-campaigns-101-a-deep-dive-into-adobe-marketo-engage-s-most/ba-p/313385?profile.language=de#M1838)
