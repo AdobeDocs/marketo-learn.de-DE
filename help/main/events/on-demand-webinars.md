@@ -30,4 +30,4 @@ ht-degree: 0%
 
 On-Demand-Webinare erfassen und verfeinern die Leads, die sich für Ihre Veranstaltung registriert haben und nicht teilgenommen haben. Sie möchten jedoch Informationen zu der Veranstaltung erhalten, indem Sie sich die Aufzeichnung ansehen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3436552/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3506206/?captions=ger&learn=on)
